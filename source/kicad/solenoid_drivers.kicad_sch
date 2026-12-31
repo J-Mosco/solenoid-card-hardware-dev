@@ -4604,16 +4604,6 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 124.46) (xy 176.53 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20c16b1c-9337-423c-94a7-147137659d98")
-	)
-	(wire
-		(pts
 			(xy 171.45 234.95) (xy 176.53 234.95)
 		)
 		(stroke
@@ -7194,16 +7184,6 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 245.11) (xy 176.53 245.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4c4de03-afc9-4f9b-a6d0-da1b05897aeb")
-	)
-	(wire
-		(pts
 			(xy 378.46 212.09) (xy 321.31 212.09)
 		)
 		(stroke
@@ -7783,17 +7763,6 @@
 		)
 		(uuid "073da36e-e031-422a-b18b-90d7a203f28a")
 	)
-	(hierarchical_label "NSLEEP_B"
-		(shape input)
-		(at 168.91 245.11 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1088e860-af42-4f0a-b41a-84ea42d1ed06")
-	)
 	(hierarchical_label "EN_B_2"
 		(shape input)
 		(at 247.65 250.19 0)
@@ -7914,17 +7883,6 @@
 			(justify left)
 		)
 		(uuid "4fd7f928-a4d7-4a01-a373-f61a828eb98f")
-	)
-	(hierarchical_label "NSLEEP_A"
-		(shape input)
-		(at 168.91 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5a5089f9-ecd2-4fc2-ac99-e9624140e13f")
 	)
 	(hierarchical_label "VREF"
 		(shape output)
@@ -9513,7 +9471,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "100k"
 			(at 270.51 369.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9551,6 +9509,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60491"
+			(at 267.97 368.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 267.97 368.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-07100KL"
+			(at 267.97 368.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0015"
+			(at 267.97 368.3 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9974,7 +9968,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 368.3 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -10147,7 +10141,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "10k"
 			(at 270.51 377.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10185,6 +10179,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 267.97 375.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 267.97 375.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-0710KL"
+			(at 267.97 375.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0009"
+			(at 267.97 375.92 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11009,7 +11039,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ28A"
+		(property "Value" "SMAJ28CA"
 			(at 347.98 140.9699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11042,7 +11072,7 @@
 				)
 			)
 		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 33.0Vr, SMA(DO-214AC)"
+		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
 			(at 350.52 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -12106,7 +12136,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ28A"
+		(property "Value" "SMAJ28CA"
 			(at 347.98 242.5699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12139,7 +12169,7 @@
 				)
 			)
 		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 33.0Vr, SMA(DO-214AC)"
+		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
 			(at 350.52 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -15060,7 +15090,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TVS2700DRV"
+		(property "Value" "TVS3300DRV"
 			(at 59.69 375.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15082,7 +15112,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tvs2700.pdf"
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tvs3300.pdf"
 			(at 53.34 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -15093,7 +15123,7 @@
 				)
 			)
 		)
-		(property "Description" "Flat-Clamp Surge Protection Device. 27Vrwm, WSON-6"
+		(property "Description" "33V flat-clamp surge protection device, WSON-6"
 			(at 55.88 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -17143,7 +17173,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ28A"
+		(property "Value" "SMAJ28CA"
 			(at 347.98 102.8699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17176,7 +17206,7 @@
 				)
 			)
 		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 33.0Vr, SMA(DO-214AC)"
+		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
 			(at 350.52 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -17599,7 +17629,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ28A"
+		(property "Value" "SMAJ28CA"
 			(at 347.98 160.0199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17632,7 +17662,7 @@
 				)
 			)
 		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 33.0Vr, SMA(DO-214AC)"
+		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
 			(at 350.52 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -18230,7 +18260,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ28A"
+		(property "Value" "SMAJ28CA"
 			(at 347.98 261.6199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18263,7 +18293,7 @@
 				)
 			)
 		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 33.0Vr, SMA(DO-214AC)"
+		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
 			(at 350.52 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -19398,7 +19428,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 407.67 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -23309,7 +23339,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ28A"
+		(property "Value" "SMAJ28CA"
 			(at 347.98 280.6699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23342,7 +23372,7 @@
 				)
 			)
 		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 33.0Vr, SMA(DO-214AC)"
+		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
 			(at 350.52 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -24344,7 +24374,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ28A"
+		(property "Value" "SMAJ28CA"
 			(at 347.98 121.9199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24377,7 +24407,7 @@
 				)
 			)
 		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 33.0Vr, SMA(DO-214AC)"
+		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
 			(at 350.52 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -25084,7 +25114,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ28A"
+		(property "Value" "SMAJ28CA"
 			(at 347.98 223.5199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25117,7 +25147,7 @@
 				)
 			)
 		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 33.0Vr, SMA(DO-214AC)"
+		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
 			(at 350.52 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -25153,5 +25183,89 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 172.72 121.92) (xy 172.72 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5efad295-ec3b-4c5e-8d6d-9ed695848eac")
+	)
+	(wire
+		(pts
+			(xy 172.72 124.46) (xy 176.53 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62c55c35-1111-495a-bc96-75fffa8a80bf")
+	)
+	(junction
+		(at 172.72 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06278374-e0e1-4115-8726-4949ae9f3a81")
+	)
+	(wire
+		(pts
+			(xy 172.72 242.57) (xy 172.72 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f242181-ed5e-4abc-b48e-11753bcbd2ad")
+	)
+	(wire
+		(pts
+			(xy 172.72 245.11) (xy 176.53 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c886e927-0bab-46e5-8da8-d66c2ce04536")
+	)
+	(junction
+		(at 172.72 242.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "55818318-d6db-472c-acdb-8272167bfabb")
+	)
+	(wire
+		(pts
+			(xy 350.52 162.56) (xy 353.06 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18b09fdb-8df2-4a9d-a4a3-6d775cddcf5f")
+	)
+	(junction
+		(at 353.06 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60f8ee3d-71b6-4013-ac3b-3db6f7093d09")
+	)
+	(wire
+		(pts
+			(xy 350.52 283.21) (xy 353.06 283.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c34a2ee-30aa-471f-8e31-c44307ded8b4")
+	)
+	(junction
+		(at 353.06 283.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8fe3173d-52c5-4e76-8e27-3721b12044a0")
 	)
 )

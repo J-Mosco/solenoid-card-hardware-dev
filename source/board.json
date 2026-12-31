@@ -1,7 +1,7 @@
 {
   "name": "Solenoid card",
   "what": "Plug-in card that switches 8 solenoids, valves or small motors for the open source robot controller.",
-  "draft": "Draft. The schematic still needs fixes. Only the shared card section is placed; the drivers and connectors are not. Do not order this board.",
+  "draft": "Draft. The clear schematic faults are fixed, and some points still need a decision. Only the shared card section is placed; the drivers and connectors are not. Do not order this board.",
   "highlights": [
     [
       "8",

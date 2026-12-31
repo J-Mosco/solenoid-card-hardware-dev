@@ -4962,16 +4962,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 64.77) (xy 142.24 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60b4aead-045a-4c1f-846a-ead168d1e978")
-	)
-	(wire
-		(pts
 			(xy 189.23 107.95) (xy 196.85 107.95)
 		)
 		(stroke
@@ -5309,16 +5299,6 @@
 			(type default)
 		)
 		(uuid "a37145f5-e2f3-486c-9336-54ff60d75348")
-	)
-	(wire
-		(pts
-			(xy 142.24 64.77) (xy 153.67 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a428fb85-0ab4-41fc-923c-f33abd7318e7")
 	)
 	(wire
 		(pts
@@ -6467,17 +6447,6 @@
 		)
 		(uuid "5d38f838-de54-4621-963f-4e1b226de547")
 	)
-	(hierarchical_label "NSLEEP_B"
-		(shape output)
-		(at 142.24 67.31 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "66530714-a599-4f21-9737-2da4cb7bd1d9")
-	)
 	(hierarchical_label "THERM_B"
 		(shape input)
 		(at 189.23 97.79 0)
@@ -6730,17 +6699,6 @@
 			(justify right)
 		)
 		(uuid "daa5b2c1-19ee-4afb-b7cb-76567f1d1d4f")
-	)
-	(hierarchical_label "NSLEEP_A"
-		(shape output)
-		(at 142.24 64.77 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "df167e66-2a0d-4ff6-ab95-0e67a6dd74cb")
 	)
 	(hierarchical_label "NFAULT_A"
 		(shape bidirectional)
@@ -7104,7 +7062,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 217.17 202.2348 0)
 			(hide yes)
 			(show_name no)
@@ -7344,7 +7302,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 217.17 221.2848 0)
 			(hide yes)
 			(show_name no)
@@ -7801,7 +7759,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 217.17 240.3348 0)
 			(hide yes)
 			(show_name no)
@@ -8792,7 +8750,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 217.17 265.7348 0)
 			(hide yes)
 			(show_name no)
@@ -9105,7 +9063,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 217.17 259.3848 0)
 			(hide yes)
 			(show_name no)
@@ -9391,7 +9349,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 217.17 195.8848 0)
 			(hide yes)
 			(show_name no)
@@ -10352,7 +10310,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 217.17 214.9348 0)
 			(hide yes)
 			(show_name no)
@@ -10431,7 +10389,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 217.17 233.9848 0)
 			(hide yes)
 			(show_name no)
@@ -10510,7 +10468,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 217.17 253.0348 0)
 			(hide yes)
 			(show_name no)
@@ -13218,7 +13176,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 217.17 227.6348 0)
 			(hide yes)
 			(show_name no)
@@ -13829,7 +13787,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 217.17 208.5848 0)
 			(hide yes)
 			(show_name no)
@@ -13908,7 +13866,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 217.17 246.6848 0)
 			(hide yes)
 			(show_name no)
@@ -14020,7 +13978,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C50254"
+		(property "LCSC#" "C57895"
 			(at 26.67 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -14031,7 +13989,7 @@
 				)
 			)
 		)
-		(property "cost" "0.03"
+		(property "cost" "0.02"
 			(at 26.67 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -14064,7 +14022,7 @@
 				)
 			)
 		)
-		(property "Part number" "CL31B225KBHNNNE"
+		(property "Part number" "CL10A225KA8NNNC"
 			(at 26.67 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -14171,5 +14129,25 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 166.37 46.99) (xy 168.91 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76b0957f-d44f-4eb4-adaa-a8497b5ec1c4")
+	)
+	(junction
+		(at 168.91 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "628d94e0-e313-4215-8714-918ea42ebb20")
+	)
+	(no_connect
+		(at 153.67 64.77)
+		(uuid "0827fbf5-de48-43cb-8dfe-f6e91096f8b6")
 	)
 )

@@ -47,16 +47,6 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 68.58) (xy 177.8 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f33c056-5a48-4252-ae2f-a91ef00d91ba")
-	)
-	(wire
-		(pts
 			(xy 111.76 134.62) (xy 177.8 134.62)
 		)
 		(stroke
@@ -174,16 +164,6 @@
 			(type default)
 		)
 		(uuid "7aba6a12-1b8c-4356-9df7-75eb3ac3c7af")
-	)
-	(wire
-		(pts
-			(xy 161.29 38.1) (xy 177.8 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7baff432-8b30-4d75-9d0c-228d23ea583e")
 	)
 	(wire
 		(pts
@@ -596,26 +576,6 @@
 		(pin "EN_A_1" output
 			(at 177.8 53.34 180)
 			(uuid "29612980-713b-4d72-8c85-072e3aeed7ca")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "NSLEEP_B" output
-			(at 177.8 68.58 180)
-			(uuid "e3c86eca-c9d0-477a-8d70-089caa30600b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "NSLEEP_A" output
-			(at 177.8 38.1 180)
-			(uuid "a0574a30-17a4-4375-9d6f-ae4f3571ae2a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1185,16 +1145,6 @@
 				(justify right)
 			)
 		)
-		(pin "NSLEEP_A" input
-			(at 161.29 38.1 0)
-			(uuid "c3bdeadf-8cac-46bf-8f4a-8409037ecf7e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "IN_A_3" input
 			(at 161.29 48.26 0)
 			(uuid "2d395928-8116-45fe-b315-3a0805f8b726")
@@ -1358,16 +1308,6 @@
 		(pin "NFAULT_B" bidirectional
 			(at 161.29 71.12 0)
 			(uuid "d0b2d14a-f635-4b12-9f47-21807900b18b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "NSLEEP_B" input
-			(at 161.29 68.58 0)
-			(uuid "8e2a2735-eb61-4c1e-8dbd-9f7dd56ec9af")
 			(effects
 				(font
 					(size 1.27 1.27)
