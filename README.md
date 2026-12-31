@@ -18,7 +18,7 @@ Plug-in card that switches 8 solenoids, valves or small motors for the [open sou
 - `kicad/`: the design. Open `Solenoid Card Module.kicad_pro` in KiCad 10. The board file does not have the schematic fixes yet: run *Update PCB from Schematic* first.
 - `board.json`: the text in the 3D view
 
-**[outputs](outputs)**: what comes out
+**[outputs](outputs)**: what comes out. These files are older than the schematic and will be rebuilt when it is finished.
 - `schematic.pdf`: the schematic
 - `bom.csv`: parts list. 85 parts have no order number yet.
 

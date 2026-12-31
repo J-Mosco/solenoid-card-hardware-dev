@@ -3387,6 +3387,1043 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "board_parts:TVS_FlatClamp_WSON6"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TVS_FlatClamp_WSON6"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tvs3300.pdf"
+				(at -1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Flat-clamp surge protection, TVS2700 or TVS3300, WSON-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS voltage suppressor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*WSON*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TVS_FlatClamp_WSON6_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TVS_FlatClamp_WSON6_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "board_parts:IPD90P04P4L-04"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "IPD90P04P4L-04"
+				(at 5.08 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "P-channel MOSFET, -40V, 4.3mOhm, TO-252"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "PMOS P-MOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "IPD90P04P4L-04_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 -0.381) (xy 3.683 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "IPD90P04P4L-04_1_1"
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 297.18 218.44)
@@ -8625,7 +9662,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 135.89 383.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8933,7 +9970,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 391.16 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9011,7 +10048,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 254 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9089,7 +10126,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 116.84 344.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10419,7 +11456,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 368.3 365.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10497,7 +11534,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 529.59 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10960,7 +11997,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 422.91 267.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11016,7 +12053,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ33A")
+		(lib_id "Device:D_TVS")
 		(at 350.52 139.7 90)
 		(mirror x)
 		(unit 1)
@@ -11072,7 +12109,7 @@
 				)
 			)
 		)
-		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
+		(property "Description" "Bidirectional TVS diode, 28V, 400W, SMA"
 			(at 350.52 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -11094,11 +12131,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "532c380e-d14e-4663-a5b7-de99abe16314")
-		)
 		(pin "1"
-			(uuid "27f40172-cd48-42c2-9efb-5fc4e4b9ec6b")
+			(uuid "984c05ce-fd88-47ce-9090-1ca16b11cc30")
+		)
+		(pin "2"
+			(uuid "184d58d6-fe5e-40f6-9539-6dbc4d5ffe07")
 		)
 		(instances
 			(project "Solenoid Card Module"
@@ -11218,7 +12255,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 415.29 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11296,7 +12333,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 383.54 265.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12114,7 +13151,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ33A")
+		(lib_id "Device:D_TVS")
 		(at 350.52 241.3 90)
 		(mirror x)
 		(unit 1)
@@ -12169,7 +13206,7 @@
 				)
 			)
 		)
-		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
+		(property "Description" "Bidirectional TVS diode, 28V, 400W, SMA"
 			(at 350.52 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -12191,11 +13228,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "ab73e7c1-cbee-4619-9781-81eae4dae1ff")
-		)
 		(pin "1"
-			(uuid "6ad728dc-1570-4e9f-8bce-7ba0e78ae43d")
+			(uuid "44518def-25b7-4cbc-9a99-ed0226f6de6f")
+		)
+		(pin "2"
+			(uuid "a0a41fd4-a34e-46de-b628-d450711b91f8")
 		)
 		(instances
 			(project "Solenoid Card Module"
@@ -13652,7 +14689,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 407.67 365.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13816,7 +14853,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 233.68 339.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14716,7 +15753,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 422.91 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15012,7 +16049,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 391.16 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15068,8 +16105,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:TVS2700DRV")
-		(at 55.88 374.65 0)
+		(lib_id "board_parts:TVS_FlatClamp_WSON6")
+		(at 55.88 374.65 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15080,7 +16117,7 @@
 		(fields_autoplaced yes)
 		(uuid "73daa7a4-9b10-4187-921c-075a2ab77841")
 		(property "Reference" "U14"
-			(at 59.69 373.3799 0)
+			(at 58.42 373.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15090,8 +16127,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TVS3300DRV"
-			(at 59.69 375.9199 0)
+		(property "Value" "TVS3300"
+			(at 58.42 375.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15112,7 +16149,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tvs3300.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tvs3300.pdf"
 			(at 53.34 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -15134,26 +16171,26 @@
 				)
 			)
 		)
-		(pin "6"
-			(uuid "78232fe3-8333-424b-9bf4-d51b5d3ac894")
-		)
-		(pin "3"
-			(uuid "de0e794f-0e97-40c5-9ed4-8e4451f2a44a")
-		)
-		(pin "2"
-			(uuid "1ce559cb-6d8e-4203-b5a0-1267c8d562dd")
-		)
-		(pin "7"
-			(uuid "0ead4894-3280-42c7-97ec-6741fe45c650")
-		)
 		(pin "4"
-			(uuid "9f043d55-8fac-44f5-9451-5152f72c4b84")
-		)
-		(pin "1"
-			(uuid "bf828a1e-be0b-455e-b9ba-b45e929480de")
+			(uuid "27c29e6c-c9ed-4132-b067-30a751f36deb")
 		)
 		(pin "5"
-			(uuid "0f75bb5c-3006-4d24-9080-6f276bfc87a6")
+			(uuid "7a89fee0-c14c-4c5c-a85d-28b563f50d3d")
+		)
+		(pin "6"
+			(uuid "9915d487-178d-40cf-810b-86cb38cfdd5c")
+		)
+		(pin "1"
+			(uuid "f1bee951-9e45-45ec-8de2-86af8f070b65")
+		)
+		(pin "2"
+			(uuid "55229a08-c4a5-48ef-a75b-810bdceaee47")
+		)
+		(pin "3"
+			(uuid "22bdc5da-764a-4103-bfab-c796a51143fe")
+		)
+		(pin "7"
+			(uuid "e42678ce-361e-4649-b244-665e616b52cd")
 		)
 		(instances
 			(project "Solenoid Card Module"
@@ -15367,7 +16404,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 55.88 387.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15445,7 +16482,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 267.97 384.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15605,7 +16642,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 415.29 284.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15895,7 +16932,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 415.29 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16141,7 +17178,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 266.7 341.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16310,7 +17347,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 391.16 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16503,7 +17540,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 107.95 325.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16802,7 +17839,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 146.05 341.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17150,7 +18187,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ33A")
+		(lib_id "Device:D_TVS")
 		(at 350.52 101.6 90)
 		(mirror x)
 		(unit 1)
@@ -17206,7 +18243,7 @@
 				)
 			)
 		)
-		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
+		(property "Description" "Bidirectional TVS diode, 28V, 400W, SMA"
 			(at 350.52 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -17228,11 +18265,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "661ea0ae-4cf4-4986-8d8c-c2ec0863b79f")
-		)
 		(pin "1"
-			(uuid "62095826-bc5a-4019-933e-f4abe2bca214")
+			(uuid "526a317f-79a2-429d-a69b-a1b2b3256c57")
+		)
+		(pin "2"
+			(uuid "57e19dcb-0352-46b0-a99b-7fe37609f06a")
 		)
 		(instances
 			(project "Solenoid Card Module"
@@ -17266,7 +18303,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 274.32 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17606,7 +18643,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ33A")
+		(lib_id "Device:D_TVS")
 		(at 350.52 158.75 90)
 		(mirror x)
 		(unit 1)
@@ -17662,7 +18699,7 @@
 				)
 			)
 		)
-		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
+		(property "Description" "Bidirectional TVS diode, 28V, 400W, SMA"
 			(at 350.52 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -17684,11 +18721,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "fd1c8b66-584d-4cfd-a252-3f44618da754")
-		)
 		(pin "1"
-			(uuid "716bae0b-12f8-45a6-800c-30602f47355e")
+			(uuid "64261675-a2da-42ae-9b77-ff60009e5a02")
+		)
+		(pin "2"
+			(uuid "0bae7729-4d4a-4011-8105-9fcc51d8b3d0")
 		)
 		(instances
 			(project "Solenoid Card Module"
@@ -17722,7 +18759,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 415.29 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18099,7 +19136,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 154.94 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18237,7 +19274,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ33A")
+		(lib_id "Device:D_TVS")
 		(at 350.52 260.35 90)
 		(mirror x)
 		(unit 1)
@@ -18293,7 +19330,7 @@
 				)
 			)
 		)
-		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
+		(property "Description" "Bidirectional TVS diode, 28V, 400W, SMA"
 			(at 350.52 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -18315,11 +19352,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "9fae1911-a99e-4dc0-97c8-f3b38e332df6")
-		)
 		(pin "1"
-			(uuid "5b8d467c-3beb-43a1-9ba0-7b29549936d5")
+			(uuid "ab366398-a21e-4fe1-8d14-5a2ce07a91e8")
+		)
+		(pin "2"
+			(uuid "e7eed742-3b45-4d74-a8bd-1deb1ebe7133")
 		)
 		(instances
 			(project "Solenoid Card Module"
@@ -18490,7 +19527,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 274.32 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18568,7 +19605,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 153.67 325.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18888,7 +19925,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 383.54 227.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19339,7 +20376,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 422.91 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19773,7 +20810,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 383.54 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20253,7 +21290,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 279.4 318.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20558,7 +21595,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 154.94 224.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20866,84 +21903,6 @@
 			(project "Solenoid Card Module"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/ef6987b1-33db-4b26-afdd-3f0785069835"
 					(reference "#PWR077")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 101.6 365.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c00188e5-13cf-4f9e-8d7d-c0a780b76744")
-		(property "Reference" "#PWR067"
-			(at 101.6 369.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 101.6 360.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 101.6 365.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 365.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 101.6 365.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6f620a6f-f5ab-4879-8037-942d8b3f9bdb")
-		)
-		(instances
-			(project "Solenoid Card Module"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/ef6987b1-33db-4b26-afdd-3f0785069835"
-					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -21416,7 +22375,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 383.54 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21494,7 +22453,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 353.06 289.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22028,7 +22987,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 353.06 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22323,7 +23282,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 254 227.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22401,7 +23360,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 391.16 248.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23045,7 +24004,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 171.45 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23316,7 +24275,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ33A")
+		(lib_id "Device:D_TVS")
 		(at 350.52 279.4 90)
 		(mirror x)
 		(unit 1)
@@ -23372,7 +24331,7 @@
 				)
 			)
 		)
-		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
+		(property "Description" "Bidirectional TVS diode, 28V, 400W, SMA"
 			(at 350.52 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -23394,11 +24353,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "c39091d7-dbee-4026-8835-94275deee2f5")
-		)
 		(pin "1"
-			(uuid "b5d69262-5acb-4b39-9a9d-d8630539450c")
+			(uuid "a93d97ef-cffe-45ff-a5f6-86f655a25e44")
+		)
+		(pin "2"
+			(uuid "deaa930e-84c7-48b3-bb3a-36865b8b9513")
 		)
 		(instances
 			(project "Solenoid Card Module"
@@ -23566,7 +24525,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 171.45 279.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24352,7 +25311,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ33A")
+		(lib_id "Device:D_TVS")
 		(at 350.52 120.65 90)
 		(mirror x)
 		(unit 1)
@@ -24407,7 +25366,7 @@
 				)
 			)
 		)
-		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
+		(property "Description" "Bidirectional TVS diode, 28V, 400W, SMA"
 			(at 350.52 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -24429,11 +25388,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "9c867444-6a0a-42ea-b6b9-cf03ad8354fc")
-		)
 		(pin "1"
-			(uuid "101f6c28-147d-42b1-935d-b741794fd866")
+			(uuid "d5ce62ed-41bd-4f3c-ac6a-109989d172b3")
+		)
+		(pin "2"
+			(uuid "b4449bc0-5ee3-4177-98df-2d5d9482ba37")
 		)
 		(instances
 			(project "Solenoid Card Module"
@@ -24739,7 +25698,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_LOGIC"
 			(at 422.91 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25035,7 +25994,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND_POWER"
 			(at 121.92 382.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25091,7 +26050,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ33A")
+		(lib_id "Device:D_TVS")
 		(at 350.52 222.25 90)
 		(mirror x)
 		(unit 1)
@@ -25147,7 +26106,7 @@
 				)
 			)
 		)
-		(property "Description" "400W bidirectional TVS diode, 28V stand-off, SMA"
+		(property "Description" "Bidirectional TVS diode, 28V, 400W, SMA"
 			(at 350.52 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -25169,11 +26128,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "7bbca493-a32c-429b-83c5-16c81bf9df18")
-		)
 		(pin "1"
-			(uuid "6fbd0cb0-53cd-4e55-9231-e36cbe10aa43")
+			(uuid "663ca32e-10fa-4b75-911c-d4227d604d36")
+		)
+		(pin "2"
+			(uuid "1c5ecbc7-4853-44f7-8178-c5c2f85e1837")
 		)
 		(instances
 			(project "Solenoid Card Module"
@@ -25267,5 +26226,749 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8fe3173d-52c5-4e76-8e27-3721b12044a0")
+	)
+	(wire
+		(pts
+			(xy 55.88 367.03) (xy 55.88 370.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "694de580-8519-466e-8c11-b3f9a13ced53")
+	)
+	(wire
+		(pts
+			(xy 55.88 378.46) (xy 55.88 382.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95d618ef-7f9a-49ec-b67a-d18c5ee970cb")
+	)
+	(symbol
+		(lib_id "board_parts:IPD90P04P4L-04")
+		(at 59.69 337.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "28d88b64-738c-48e3-91e9-4a82e52f9a85")
+		(property "Reference" "Q1"
+			(at 59.69 330.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IPD90P04P4L-04"
+			(at 59.69 332.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "P-channel MOSFET, -40V, 4.3mOhm"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C3289172"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "IPD90P04P4L04ATMA2"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "1.5379"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "988b7177-d6d9-4f7c-965c-3a93fab9553e")
+		)
+		(pin "2"
+			(uuid "f211a219-26fc-4edb-96a8-6e2a1d9ed13e")
+		)
+		(pin "3"
+			(uuid "6e8f8b38-bcae-41ad-bce2-d191c5e37f46")
+		)
+		(instances
+			(project "Solenoid Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/ef6987b1-33db-4b26-afdd-3f0785069835"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 69.85 339.09 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5a5795fc-b894-4a6f-b682-9b54911d13f5")
+		(property "Reference" "D57"
+			(at 72.39 337.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BZT52C12"
+			(at 72.39 340.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "12V zener diode, 500mW"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C173429"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "BZT52C12"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0163"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce39bdcc-ed02-490f-b459-436fe00b50e3")
+		)
+		(pin "2"
+			(uuid "f9d1c1e4-e0e3-4057-9a73-2682bdf27e1e")
+		)
+		(instances
+			(project "Solenoid Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/ef6987b1-33db-4b26-afdd-3f0785069835"
+					(reference "D57")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 64.77 335.28) (xy 69.85 335.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a3f1917-3346-41b2-8b4b-dac7fc0bcb9f")
+	)
+	(junction
+		(at 69.85 335.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f786cf9-74ad-4c21-b716-4fb1c7d60225")
+	)
+	(wire
+		(pts
+			(xy 59.69 342.9) (xy 69.85 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d65b6229-064f-4484-a165-73da69ab1ed2")
+	)
+	(junction
+		(at 59.69 342.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "984d1709-9a89-4953-a200-824900e39201")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 59.69 346.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0aa86e32-38fb-4639-bfad-8080bb65010f")
+		(property "Reference" "R65"
+			(at 62.23 345.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 62.23 347.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 59.69 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 59.69 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Generic Allowed?" "yes"
+			(at 59.69 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 59.69 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0009"
+			(at 59.69 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 59.69 346.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-0710KL"
+			(at 59.69 346.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4b1d4190-c005-47b4-b7e2-76132b42d5fc")
+		)
+		(pin "1"
+			(uuid "46d1c587-43e5-44b9-b85e-7a61c48b2bb5")
+		)
+		(instances
+			(project "Solenoid Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/ef6987b1-33db-4b26-afdd-3f0785069835"
+					(reference "R65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 43.18 335.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4916d313-3891-43c3-9d06-4ba44c06e2ad")
+		(property "Reference" "F1"
+			(at 43.18 330.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "15A"
+			(at 43.18 332.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C136393"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JDTfuse"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "JFC2410-2150TS"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0858"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "232d43db-bcdc-4b7c-9d72-c41df89bb82d")
+		)
+		(pin "2"
+			(uuid "8ad3b020-7f51-4d32-853b-7f48ed6e4f0a")
+		)
+		(instances
+			(project "Solenoid Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/ef6987b1-33db-4b26-afdd-3f0785069835"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 46.99 335.28) (xy 54.61 335.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1392c03-bef9-49d9-9441-ee4a0f28743e")
+	)
+	(wire
+		(pts
+			(xy 29.21 335.28) (xy 39.37 335.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bee10ad1-a339-4100-bd12-3aba1eaa42b4")
+	)
+	(label "VBUS_IN"
+		(at 29.21 335.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3b9ce3a-848b-47f7-aa88-fbee517a8405")
+	)
+	(wire
+		(pts
+			(xy 69.85 335.28) (xy 77.47 335.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "427a6a96-7473-45cf-900d-01ae0c1fae00")
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 77.47 335.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1899c220-2d81-4ea3-9b8b-8073bb62634a")
+		(property "Reference" "#PWR0505"
+			(at 77.47 339.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 77.47 330.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 77.47 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 77.47 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b8780b97-ab42-4f4b-bd16-5430fc8124bd")
+		)
+		(instances
+			(project "Solenoid Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/ef6987b1-33db-4b26-afdd-3f0785069835"
+					(reference "#PWR0505")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 59.69 350.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e180d3c7-1922-4eab-bf76-2fe4e77edf56")
+		(property "Reference" "#PWR0506"
+			(at 59.69 356.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_POWER"
+			(at 59.69 355.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.69 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 59.69 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1bc4bce7-a724-4ff5-a053-c42143212165")
+		)
+		(instances
+			(project "Solenoid Card Module"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/ef6987b1-33db-4b26-afdd-3f0785069835"
+					(reference "#PWR0506")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VBUS_IN"
+		(at 101.6 365.76 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "535cbb7d-08d2-4a68-96c6-cc8639dfc7ec")
 	)
 )
