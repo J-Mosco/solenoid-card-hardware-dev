@@ -1,0 +1,126 @@
+{
+  "name": "Solenoid card",
+  "what": "Plug-in card that switches 8 solenoids, valves or small motors for the open source robot controller.",
+  "draft": "Draft. The schematic still needs fixes. Only the shared card section is placed; the drivers and connectors are not. Do not order this board.",
+  "highlights": [
+    [
+      "8",
+      "",
+      "outputs"
+    ],
+    [
+      "24",
+      "V",
+      "load supply"
+    ]
+  ],
+  "specs": {
+    "Size": "85 × 100 mm",
+    "Layers": "4",
+    "Drivers": "2 × DRV8844",
+    "Current sensing": "Every output",
+    "MCU": "STM32F411"
+  },
+  "guide": [
+    {
+      "title": "Card connector",
+      "text": "Plugs into the backplane. Brings in power, 16 signal lines, and a serial link to the microcontroller.",
+      "sheets": [
+        "FPGA Connector"
+      ],
+      "main": [
+        "J1"
+      ]
+    },
+    {
+      "title": "Microcontroller",
+      "text": "Switches the outputs, and watches current, supply voltage, temperature and faults.",
+      "sheets": [
+        "MCU"
+      ],
+      "main": [
+        "U1"
+      ]
+    },
+    {
+      "title": "Output drivers",
+      "text": "Two driver chips with four outputs each. An output can switch a load to ground or to the supply, and two together can reverse a load.",
+      "sheets": [
+        "Solenoid Drivers"
+      ],
+      "main": [
+        "U9",
+        "U15",
+        "J12"
+      ],
+      "parts": [
+        "U9",
+        "U15",
+        "J12",
+        "J13",
+        "J14",
+        "J15",
+        "J16",
+        "J17",
+        "J18",
+        "J19"
+      ]
+    },
+    {
+      "title": "Current sensing",
+      "text": "A small resistor and an amplifier on each output measure its current in both directions.",
+      "sheets": [
+        "Solenoid Drivers"
+      ],
+      "main": [
+        "U10",
+        "R17"
+      ],
+      "parts": [
+        "U10",
+        "U11",
+        "U12",
+        "U13",
+        "U16",
+        "U17",
+        "U18",
+        "U19",
+        "U21",
+        "R17",
+        "R18",
+        "R19",
+        "R20",
+        "R23",
+        "R24",
+        "R25",
+        "R26"
+      ]
+    },
+    {
+      "title": "Load supply",
+      "text": "The loads have their own supply input, with surge protection and eight large capacitors.",
+      "sheets": [
+        "Solenoid Drivers"
+      ],
+      "main": [
+        "J11",
+        "U14"
+      ],
+      "parts": [
+        "J11",
+        "U14",
+        "C29",
+        "C30",
+        "C31",
+        "C32",
+        "C33",
+        "C34",
+        "C35",
+        "C36"
+      ]
+    }
+  ],
+  "prices_checked": "2026-12-30",
+  "repo": "https://github.com/J-Mosco/solenoid-card-hardware-dev",
+  "view": "https://j-mosco.github.io/solenoid-card-hardware-dev/"
+}
