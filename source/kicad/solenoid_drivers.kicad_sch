@@ -217,7 +217,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Amplifier_Operational:TLV9001IDCK"
+		(symbol "board_parts:TLV9001TIDCK"
 			(pin_names
 				(offset 0.127)
 			)
@@ -236,7 +236,7 @@
 					)
 				)
 			)
-			(property "Value" "TLV9001IDCK"
+			(property "Value" "TLV9001TIDCK"
 				(at 11.43 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -301,7 +301,7 @@
 					)
 				)
 			)
-			(symbol "TLV9001IDCK_0_1"
+			(symbol "TLV9001TIDCK_0_1"
 				(polyline
 					(pts
 						(xy -2.54 5.08) (xy -2.54 -5.08) (xy 7.62 0) (xy -2.54 5.08)
@@ -315,7 +315,7 @@
 					)
 				)
 			)
-			(symbol "TLV9001IDCK_1_1"
+			(symbol "TLV9001TIDCK_1_1"
 				(pin input line
 					(at -5.08 2.54 0)
 					(length 2.54)
@@ -326,7 +326,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -362,7 +362,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -380,7 +380,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -9327,6 +9327,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 162.56 86.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "CL21A475KBQNNNE"
+			(at 162.56 86.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0321"
+			(at 162.56 86.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e52fa6c4-a4c1-42d1-92f6-06702bbdf8a6")
 		)
@@ -9387,7 +9414,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/075a7e54e3698b3e27011665ed540992.pdf?productCode=C388030"
 			(at 297.18 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -9420,7 +9447,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C388030"
 			(at 297.18 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -9431,7 +9458,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Walsin"
 			(at 297.18 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -9442,7 +9469,7 @@
 				)
 			)
 		)
-		(property "Part number" ""
+		(property "Part number" "0603N102J101CT"
 			(at 297.18 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -9453,7 +9480,7 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0076"
 			(at 297.18 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -9624,6 +9651,42 @@
 				)
 			)
 		)
+		(property "LCSC#" "C16015"
+			(at 297.18 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
+			(at 297.18 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SS36"
+			(at 297.18 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0383"
+			(at 297.18 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8b30f119-3ca6-4722-baba-39d3d1a7c304")
 		)
@@ -9762,7 +9825,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/075a7e54e3698b3e27011665ed540992.pdf?productCode=C388030"
 			(at 297.18 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -9795,7 +9858,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C388030"
 			(at 297.18 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -9806,7 +9869,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Walsin"
 			(at 297.18 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -9817,7 +9880,7 @@
 				)
 			)
 		)
-		(property "Part number" ""
+		(property "Part number" "0603N102J101CT"
 			(at 297.18 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -9828,7 +9891,7 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0076"
 			(at 297.18 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -9926,6 +9989,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Rubycon"
+			(at 148.59 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "63SEV100M10X10.5"
+			(at 148.59 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.2681"
+			(at 148.59 372.11 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10224,7 +10314,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C106232"
 			(at 447.04 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -10257,7 +10347,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C106232"
 			(at 447.04 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -10268,11 +10358,29 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0013"
 			(at 447.04 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 447.04 271.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-07100RL"
+			(at 447.04 271.78 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10415,7 +10523,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C106232"
 			(at 447.04 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -10448,7 +10556,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C106232"
 			(at 447.04 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -10459,11 +10567,29 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0013"
 			(at 447.04 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 447.04 252.73 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-07100RL"
+			(at 447.04 252.73 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10678,6 +10804,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "TI"
+			(at 386.08 214.63 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA187A2IDBVR"
+			(at 386.08 214.63 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.8264"
+			(at 386.08 214.63 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "530ab729-0701-4fdf-a536-d5973f5d2d9d")
 		)
@@ -10826,7 +10979,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f0135aa4724777ffc1aab3f617d0ca90.pdf?productCode=C2923260"
 			(at 110.49 370.84 0)
 			(hide yes)
 			(show_name no)
@@ -10842,6 +10995,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2923260"
+			(at 110.49 370.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Cixi Kefa Elec"
+			(at 110.49 370.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "KF2EDGSR-3.5-2*2P"
+			(at 110.49 370.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.5863"
+			(at 110.49 370.84 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10944,6 +11133,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "TI"
+			(at 417.83 151.13 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA187A2IDBVR"
+			(at 417.83 151.13 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.8264"
+			(at 417.83 151.13 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "695a937c-502d-4b16-92a0-f787706a00b6")
 		)
@@ -11016,7 +11232,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/c8d834f0a18ffa2ef2a28eb0833fbcb1.pdf?productCode=C2892547"
 			(at 368.3 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -11032,6 +11248,60 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Beta" "3950 K"
+			(at 368.3 356.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 368.3 356.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2892547"
+			(at 368.3 356.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KUU"
+			(at 368.3 356.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "KNTC0603/10KF3950"
+			(at 368.3 356.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0302"
+			(at 368.3 356.87 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11122,6 +11392,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI"
+			(at 417.83 233.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA187A2IDBVR"
+			(at 417.83 233.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.8264"
+			(at 417.83 233.68 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11334,6 +11631,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C16015"
+			(at 297.18 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
+			(at 297.18 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SS36"
+			(at 297.18 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0383"
+			(at 297.18 132.08 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11712,7 +12045,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C60490"
 			(at 233.68 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -11728,6 +12061,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 233.68 322.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 233.68 322.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-0710KL"
+			(at 233.68 322.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0009"
+			(at 233.68 322.58 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11819,6 +12188,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 162.56 219.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "CL21A475KBQNNNE"
+			(at 162.56 219.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0321"
+			(at 162.56 219.71 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12131,6 +12527,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "GOODWORK"
+			(at 350.52 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ28CA"
+			(at 350.52 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0337"
+			(at 350.52 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "984c05ce-fd88-47ce-9090-1ca16b11cc30")
 		)
@@ -12189,7 +12612,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f0135aa4724777ffc1aab3f617d0ca90.pdf?productCode=C2923260"
 			(at 510.54 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -12205,6 +12628,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2923260"
+			(at 510.54 177.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Cixi Kefa Elec"
+			(at 510.54 177.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "KF2EDGSR-3.5-2*2P"
+			(at 510.54 177.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.5863"
+			(at 510.54 177.8 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12643,7 +13102,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f0135aa4724777ffc1aab3f617d0ca90.pdf?productCode=C2923260"
 			(at 510.54 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12659,6 +13118,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2923260"
+			(at 510.54 152.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Cixi Kefa Elec"
+			(at 510.54 152.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "KF2EDGSR-3.5-2*2P"
+			(at 510.54 152.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.5863"
+			(at 510.54 152.4 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12764,6 +13259,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Rubycon"
+			(at 161.29 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "63SEV100M10X10.5"
+			(at 161.29 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.2681"
+			(at 161.29 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8dc43b94-e452-4941-9ad2-cf1f4c04ee6f")
 		)
@@ -12824,7 +13346,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/09fe2daf22580a99fa7fea93ccb20fb7.pdf?productCode=C90540"
 			(at 243.84 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -12857,7 +13379,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C15849"
+		(property "LCSC#" "C90540"
 			(at 243.84 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -12868,7 +13390,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FH"
 			(at 243.84 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -12879,7 +13401,7 @@
 				)
 			)
 		)
-		(property "Part number" "CL10A105KB8NNNC"
+		(property "Part number" "0603B105K500NT"
 			(at 243.84 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -12890,7 +13412,7 @@
 				)
 			)
 		)
-		(property "cost" "0.44"
+		(property "cost" "0.0108"
 			(at 243.84 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -13228,6 +13750,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "GOODWORK"
+			(at 350.52 241.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ28CA"
+			(at 350.52 241.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0337"
+			(at 350.52 241.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "44518def-25b7-4cbc-9a99-ed0226f6de6f")
 		)
@@ -13364,7 +13913,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d79641c75b119a2c4dc211066947f304.pdf?productCode=C2924504"
 			(at 325.12 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -13380,6 +13929,51 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1 W, 1%"
+			(at 325.12 256.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2924504"
+			(at 325.12 256.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Milliohm"
+			(at 325.12 256.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "HoJLR1206-1W-12mR-1%-75ppm"
+			(at 325.12 256.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0745"
+			(at 325.12 256.54 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13444,7 +14038,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C106232"
 			(at 447.04 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -13477,7 +14071,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C106232"
 			(at 447.04 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -13488,11 +14082,29 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0013"
 			(at 447.04 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 447.04 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-07100RL"
+			(at 447.04 93.98 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13691,7 +14303,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C106232"
 			(at 447.04 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -13724,7 +14336,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C106232"
 			(at 447.04 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -13735,11 +14347,29 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0013"
 			(at 447.04 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 447.04 151.13 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-07100RL"
+			(at 447.04 151.13 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13908,6 +14538,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI"
+			(at 417.83 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA187A2IDBVR"
+			(at 417.83 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.8264"
+			(at 417.83 113.03 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14172,6 +14829,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "TI"
+			(at 417.83 271.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA187A2IDBVR"
+			(at 417.83 271.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.8264"
+			(at 417.83 271.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "ce4a4a9f-0a88-4fad-a25a-a25f602dce41")
 		)
@@ -14376,7 +15060,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d79641c75b119a2c4dc211066947f304.pdf?productCode=C2924504"
 			(at 325.12 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -14392,6 +15076,51 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1 W, 1%"
+			(at 325.12 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2924504"
+			(at 325.12 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Milliohm"
+			(at 325.12 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "HoJLR1206-1W-12mR-1%-75ppm"
+			(at 325.12 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0745"
+			(at 325.12 116.84 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14456,7 +15185,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d79641c75b119a2c4dc211066947f304.pdf?productCode=C2924504"
 			(at 325.12 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -14472,6 +15201,51 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1 W, 1%"
+			(at 325.12 275.59 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2924504"
+			(at 325.12 275.59 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Milliohm"
+			(at 325.12 275.59 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "HoJLR1206-1W-12mR-1%-75ppm"
+			(at 325.12 275.59 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0745"
+			(at 325.12 275.59 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14554,6 +15328,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C16015"
+			(at 297.18 233.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
+			(at 297.18 233.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SS36"
+			(at 297.18 233.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0383"
+			(at 297.18 233.68 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14645,6 +15455,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 162.56 181.61 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "CL21A475KBQNNNE"
+			(at 162.56 181.61 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0321"
+			(at 162.56 181.61 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14787,7 +15624,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f0135aa4724777ffc1aab3f617d0ca90.pdf?productCode=C2923260"
 			(at 510.54 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -14803,6 +15640,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2923260"
+			(at 510.54 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Cixi Kefa Elec"
+			(at 510.54 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "KF2EDGSR-3.5-2*2P"
+			(at 510.54 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.5863"
+			(at 510.54 139.7 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14983,6 +15856,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "TI"
+			(at 386.08 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA187A2IDBVR"
+			(at 386.08 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.8264"
+			(at 386.08 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "138b6f53-8b6d-40af-8737-4eb754e0ecab")
 		)
@@ -15088,6 +15988,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Rubycon"
+			(at 199.39 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "63SEV100M10X10.5"
+			(at 199.39 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.2681"
+			(at 199.39 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "12dbb197-2cce-44c9-aabf-045dac7b7358")
 		)
@@ -15146,7 +16073,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d79641c75b119a2c4dc211066947f304.pdf?productCode=C2924504"
 			(at 325.12 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -15162,6 +16089,51 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1 W, 1%"
+			(at 325.12 237.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2924504"
+			(at 325.12 237.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Milliohm"
+			(at 325.12 237.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "HoJLR1206-1W-12mR-1%-75ppm"
+			(at 325.12 237.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0745"
+			(at 325.12 237.49 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15328,6 +16300,42 @@
 				)
 			)
 		)
+		(property "LCSC#" "C16015"
+			(at 297.18 271.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
+			(at 297.18 271.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SS36"
+			(at 297.18 271.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0383"
+			(at 297.18 271.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1a729a0a-08cb-4253-93a2-b244ec7d5a84")
 		)
@@ -15388,7 +16396,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/075a7e54e3698b3e27011665ed540992.pdf?productCode=C388030"
 			(at 297.18 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -15421,7 +16429,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C388030"
 			(at 297.18 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -15432,7 +16440,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Walsin"
 			(at 297.18 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -15443,7 +16451,7 @@
 				)
 			)
 		)
-		(property "Part number" ""
+		(property "Part number" "0603N102J101CT"
 			(at 297.18 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -15454,7 +16462,7 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0076"
 			(at 297.18 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -15523,7 +16531,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C106232"
 			(at 447.04 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -15556,7 +16564,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C106232"
 			(at 447.04 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -15567,11 +16575,29 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0013"
 			(at 447.04 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 447.04 214.63 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-07100RL"
+			(at 447.04 214.63 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15638,7 +16664,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/075a7e54e3698b3e27011665ed540992.pdf?productCode=C388030"
 			(at 297.18 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -15671,7 +16697,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C388030"
 			(at 297.18 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -15682,7 +16708,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Walsin"
 			(at 297.18 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -15693,7 +16719,7 @@
 				)
 			)
 		)
-		(property "Part number" ""
+		(property "Part number" "0603N102J101CT"
 			(at 297.18 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -15704,7 +16730,7 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0076"
 			(at 297.18 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -16127,7 +17153,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TVS3300"
+		(property "Value" "TVS3300(ES)"
 			(at 58.42 375.92 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16149,7 +17175,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tvs3300.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/57766c963ff616834787cfd100bc4dfa.pdf?productCode=C49383416"
 			(at 53.34 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -16160,11 +17186,47 @@
 				)
 			)
 		)
-		(property "Description" "33V flat-clamp surge protection device, WSON-6"
+		(property "Description" "ElecSuper 33 V surge clamp, DFN2020-6L, exposed pad to GND"
 			(at 55.88 374.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C49383416"
+			(at 55.88 374.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ElecSuper"
+			(at 55.88 374.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "TVS3300DRVR(ES)"
+			(at 55.88 374.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.2864"
+			(at 55.88 374.65 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16202,7 +17264,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:TLV9001IDCK")
+		(lib_id "board_parts:TLV9001TIDCK")
 		(at 266.7 328.93 0)
 		(unit 1)
 		(body_style 1)
@@ -16223,7 +17285,7 @@
 				)
 			)
 		)
-		(property "Value" "TLV9001IDCK"
+		(property "Value" "TLV9001TIDCK"
 			(at 281.94 325.0498 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16255,7 +17317,7 @@
 				)
 			)
 		)
-		(property "Description" "Low-power, Rail-to-Rail, 1MHz Operational Amplifier, SOT-353"
+		(property "Description" "TI RRIO 1 MHz op amp, SC70-5, T pinout (OUT 1, IN+ 3, IN- 4)"
 			(at 266.7 328.93 0)
 			(hide yes)
 			(show_name no)
@@ -16266,13 +17328,49 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "73c523e0-bac3-451a-a80e-0d2d031d9bbc")
+		(property "LCSC#" "C2873192"
+			(at 266.7 328.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI"
+			(at 266.7 328.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "TLV9001TIDCKR"
+			(at 266.7 328.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.378"
+			(at 266.7 328.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "3"
-			(uuid "b2bbe285-d297-40fe-8982-5429ae3cad14")
+			(uuid "73c523e0-bac3-451a-a80e-0d2d031d9bbc")
 		)
 		(pin "4"
+			(uuid "b2bbe285-d297-40fe-8982-5429ae3cad14")
+		)
+		(pin "1"
 			(uuid "b01e0147-1d2c-46a3-a0e1-3ebf05b411dd")
 		)
 		(pin "2"
@@ -16360,6 +17458,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 162.56 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "CL21A475KBQNNNE"
+			(at 162.56 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0321"
+			(at 162.56 73.66 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16582,7 +17707,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C60490"
 			(at 407.67 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -16598,6 +17723,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 407.67 349.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 407.67 349.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-0710KL"
+			(at 407.67 349.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0009"
+			(at 407.67 349.25 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17030,7 +18191,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f0135aa4724777ffc1aab3f617d0ca90.pdf?productCode=C2923260"
 			(at 510.54 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -17046,6 +18207,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2923260"
+			(at 510.54 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Cixi Kefa Elec"
+			(at 510.54 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "KF2EDGSR-3.5-2*2P"
+			(at 510.54 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.5863"
+			(at 510.54 119.38 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17134,6 +18331,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C16015"
+			(at 297.18 252.73 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
+			(at 297.18 252.73 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SS36"
+			(at 297.18 252.73 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0383"
+			(at 297.18 252.73 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17303,6 +18536,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 162.56 194.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "CL21A475KBQNNNE"
+			(at 162.56 194.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0321"
+			(at 162.56 194.31 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17502,6 +18762,24 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 144.78 234.95 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-0710KL"
+			(at 144.78 234.95 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "faf58fb8-700e-4fc0-a944-d6f69650fae2")
 		)
@@ -17638,7 +18916,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/09fe2daf22580a99fa7fea93ccb20fb7.pdf?productCode=C90540"
 			(at 264.16 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -17671,7 +18949,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C15849"
+		(property "LCSC#" "C90540"
 			(at 264.16 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -17682,7 +18960,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FH"
 			(at 264.16 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -17693,7 +18971,7 @@
 				)
 			)
 		)
-		(property "Part number" "CL10A105KB8NNNC"
+		(property "Part number" "0603B105K500NT"
 			(at 264.16 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -17704,7 +18982,7 @@
 				)
 			)
 		)
-		(property "cost" "0.44"
+		(property "cost" "0.0108"
 			(at 264.16 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -17773,7 +19051,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f0135aa4724777ffc1aab3f617d0ca90.pdf?productCode=C2923260"
 			(at 510.54 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -17789,6 +19067,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2923260"
+			(at 510.54 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Cixi Kefa Elec"
+			(at 510.54 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "KF2EDGSR-3.5-2*2P"
+			(at 510.54 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.5863"
+			(at 510.54 93.98 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17937,7 +19251,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f0135aa4724777ffc1aab3f617d0ca90.pdf?productCode=C2923260"
 			(at 510.54 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -17953,6 +19267,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2923260"
+			(at 510.54 165.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Cixi Kefa Elec"
+			(at 510.54 165.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "KF2EDGSR-3.5-2*2P"
+			(at 510.54 165.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.5863"
+			(at 510.54 165.1 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18058,6 +19408,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Rubycon"
+			(at 186.69 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "63SEV100M10X10.5"
+			(at 186.69 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.2681"
+			(at 186.69 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d4e2489a-697b-4305-856e-26d0c25a72b5")
 		)
@@ -18116,7 +19493,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C106232"
 			(at 419.1 353.06 0)
 			(hide yes)
 			(show_name no)
@@ -18149,7 +19526,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C106232"
 			(at 419.1 353.06 0)
 			(hide yes)
 			(show_name no)
@@ -18160,11 +19537,29 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0013"
 			(at 419.1 353.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 419.1 353.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-07100RL"
+			(at 419.1 353.06 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18259,6 +19654,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "GOODWORK"
+			(at 350.52 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ28CA"
+			(at 350.52 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0337"
+			(at 350.52 101.6 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18434,6 +19856,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 162.56 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "CL21A475KBQNNNE"
+			(at 162.56 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0321"
+			(at 162.56 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3075f3c4-2c38-4c6b-8c9f-10d9a5985902")
 		)
@@ -18492,7 +19941,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C106232"
 			(at 379.73 353.06 0)
 			(hide yes)
 			(show_name no)
@@ -18525,7 +19974,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C106232"
 			(at 379.73 353.06 0)
 			(hide yes)
 			(show_name no)
@@ -18536,11 +19985,29 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0013"
 			(at 379.73 353.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 379.73 353.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-07100RL"
+			(at 379.73 353.06 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18605,7 +20072,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d79641c75b119a2c4dc211066947f304.pdf?productCode=C2924504"
 			(at 116.84 325.12 0)
 			(hide yes)
 			(show_name no)
@@ -18621,6 +20088,51 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1 W, 1%"
+			(at 116.84 325.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2924504"
+			(at 116.84 325.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Milliohm"
+			(at 116.84 325.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "HoJLR1206-1W-12mR-1%-75ppm"
+			(at 116.84 325.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0745"
+			(at 116.84 325.12 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18715,6 +20227,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "GOODWORK"
+			(at 350.52 158.75 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ28CA"
+			(at 350.52 158.75 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0337"
+			(at 350.52 158.75 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18859,7 +20398,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/075a7e54e3698b3e27011665ed540992.pdf?productCode=C388030"
 			(at 297.18 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -18892,7 +20431,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C388030"
 			(at 297.18 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -18903,7 +20442,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Walsin"
 			(at 297.18 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -18914,7 +20453,7 @@
 				)
 			)
 		)
-		(property "Part number" ""
+		(property "Part number" "0603N102J101CT"
 			(at 297.18 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -18925,7 +20464,7 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0076"
 			(at 297.18 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -19018,6 +20557,42 @@
 				)
 			)
 		)
+		(property "LCSC#" "C16015"
+			(at 297.18 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
+			(at 297.18 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SS36"
+			(at 297.18 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0383"
+			(at 297.18 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b021e120-3af1-42de-b899-ffcccb22e2fe")
 		)
@@ -19076,7 +20651,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d79641c75b119a2c4dc211066947f304.pdf?productCode=C2924504"
 			(at 325.12 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -19092,6 +20667,51 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1 W, 1%"
+			(at 325.12 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2924504"
+			(at 325.12 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Milliohm"
+			(at 325.12 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "HoJLR1206-1W-12mR-1%-75ppm"
+			(at 325.12 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0745"
+			(at 325.12 97.79 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19236,7 +20856,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C60490"
 			(at 368.3 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -19252,6 +20872,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 368.3 349.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 368.3 349.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-0710KL"
+			(at 368.3 349.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0009"
+			(at 368.3 349.25 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19352,6 +21008,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "GOODWORK"
+			(at 350.52 260.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ28CA"
+			(at 350.52 260.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0337"
+			(at 350.52 260.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ab366398-a21e-4fe1-8d14-5a2ce07a91e8")
 		)
@@ -19412,7 +21095,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/075a7e54e3698b3e27011665ed540992.pdf?productCode=C388030"
 			(at 297.18 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -19445,7 +21128,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C388030"
 			(at 297.18 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -19456,7 +21139,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Walsin"
 			(at 297.18 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -19467,7 +21150,7 @@
 				)
 			)
 		)
-		(property "Part number" ""
+		(property "Part number" "0603N102J101CT"
 			(at 297.18 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -19478,7 +21161,7 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0076"
 			(at 297.18 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -19703,7 +21386,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f0135aa4724777ffc1aab3f617d0ca90.pdf?productCode=C2923260"
 			(at 510.54 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -19719,6 +21402,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2923260"
+			(at 510.54 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Cixi Kefa Elec"
+			(at 510.54 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "KF2EDGSR-3.5-2*2P"
+			(at 510.54 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.5863"
+			(at 510.54 81.28 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20316,7 +22035,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d79641c75b119a2c4dc211066947f304.pdf?productCode=C2924504"
 			(at 325.12 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -20332,6 +22051,51 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1 W, 1%"
+			(at 325.12 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2924504"
+			(at 325.12 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Milliohm"
+			(at 325.12 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "HoJLR1206-1W-12mR-1%-75ppm"
+			(at 325.12 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0745"
+			(at 325.12 218.44 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20476,7 +22240,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/c8d834f0a18ffa2ef2a28eb0833fbcb1.pdf?productCode=C2892547"
 			(at 407.67 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -20492,6 +22256,60 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Beta" "3950 K"
+			(at 407.67 356.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 407.67 356.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2892547"
+			(at 407.67 356.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KUU"
+			(at 407.67 356.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "KNTC0603/10KF3950"
+			(at 407.67 356.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0302"
+			(at 407.67 356.87 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20910,7 +22728,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/5b3aae1e7925073bc9bd92db48d7aba2.pdf?productCode=C105882"
 			(at 278.13 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -20926,6 +22744,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C105882"
+			(at 278.13 375.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 278.13 375.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "CC0402KRX5R9BB104"
+			(at 278.13 375.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0043"
+			(at 278.13 375.92 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21016,6 +22870,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI"
+			(at 386.08 252.73 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA187A2IDBVR"
+			(at 386.08 252.73 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.8264"
+			(at 386.08 252.73 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21423,6 +23304,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Rubycon"
+			(at 224.79 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "63SEV100M10X10.5"
+			(at 224.79 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.2681"
+			(at 224.79 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "80324c6b-892f-4fdc-b5e4-9625c3754082")
 		)
@@ -21719,6 +23627,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI"
+			(at 386.08 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA187A2IDBVR"
+			(at 386.08 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.8264"
+			(at 386.08 93.98 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22029,7 +23964,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d79641c75b119a2c4dc211066947f304.pdf?productCode=C2924504"
 			(at 325.12 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -22045,6 +23980,51 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1 W, 1%"
+			(at 325.12 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2924504"
+			(at 325.12 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Milliohm"
+			(at 325.12 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "HoJLR1206-1W-12mR-1%-75ppm"
+			(at 325.12 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0745"
+			(at 325.12 135.89 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22142,6 +24122,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 162.56 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "CL21A475KBQNNNE"
+			(at 162.56 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0321"
+			(at 162.56 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "24cd5c99-b8b5-48a0-a79b-a1612b5501e7")
 		)
@@ -22202,7 +24209,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C60490"
 			(at 233.68 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -22218,6 +24225,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 233.68 330.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 233.68 330.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-0710KL"
+			(at 233.68 330.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0009"
+			(at 233.68 330.2 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22282,7 +24325,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C106232"
 			(at 447.04 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -22315,7 +24358,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C106232"
 			(at 447.04 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -22326,11 +24369,29 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0013"
 			(at 447.04 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 447.04 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-07100RL"
+			(at 447.04 132.08 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22586,6 +24647,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Rubycon"
+			(at 173.99 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "63SEV100M10X10.5"
+			(at 173.99 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.2681"
+			(at 173.99 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4beb6a4b-e4ec-4ab1-8cfb-16922f19a203")
 		)
@@ -22644,7 +24732,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C106232"
 			(at 447.04 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -22677,7 +24765,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C106232"
 			(at 447.04 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -22688,11 +24776,29 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0013"
 			(at 447.04 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 447.04 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-07100RL"
+			(at 447.04 113.03 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22894,7 +25000,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C106232"
 			(at 447.04 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -22927,7 +25033,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C106232"
 			(at 447.04 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -22938,11 +25044,29 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0013"
 			(at 447.04 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 447.04 233.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-07100RL"
+			(at 447.04 233.68 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23117,6 +25241,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "TI"
+			(at 148.59 328.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA187A2IDBVR"
+			(at 148.59 328.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.8264"
+			(at 148.59 328.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "6c87421c-366e-4b7e-b92f-6eb90592042f")
 		)
@@ -23238,6 +25389,24 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 144.78 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-0710KL"
+			(at 144.78 114.3 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23482,6 +25651,42 @@
 				)
 			)
 		)
+		(property "LCSC#" "C16015"
+			(at 297.18 214.63 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
+			(at 297.18 214.63 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SS36"
+			(at 297.18 214.63 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0383"
+			(at 297.18 214.63 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "edf12431-9968-4612-8572-f9f7b441af17")
 		)
@@ -23540,7 +25745,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f0135aa4724777ffc1aab3f617d0ca90.pdf?productCode=C2923260"
 			(at 510.54 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -23556,6 +25761,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2923260"
+			(at 510.54 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Cixi Kefa Elec"
+			(at 510.54 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "KF2EDGSR-3.5-2*2P"
+			(at 510.54 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.5863"
+			(at 510.54 106.68 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23661,6 +25902,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Rubycon"
+			(at 135.89 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "63SEV100M10X10.5"
+			(at 135.89 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.2681"
+			(at 135.89 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "83d56a8d-795c-41fa-9456-1da5c601f4c9")
 		)
@@ -23719,7 +25987,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d79641c75b119a2c4dc211066947f304.pdf?productCode=C2924504"
 			(at 325.12 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -23735,6 +26003,51 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1 W, 1%"
+			(at 325.12 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2924504"
+			(at 325.12 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Milliohm"
+			(at 325.12 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "HoJLR1206-1W-12mR-1%-75ppm"
+			(at 325.12 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0745"
+			(at 325.12 154.94 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23966,6 +26279,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 162.56 207.01 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "CL21A475KBQNNNE"
+			(at 162.56 207.01 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0321"
+			(at 162.56 207.01 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "47bd0d77-4b95-4896-b518-6a93b98c7f52")
 		)
@@ -24104,7 +26444,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/075a7e54e3698b3e27011665ed540992.pdf?productCode=C388030"
 			(at 297.18 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -24137,7 +26477,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C388030"
 			(at 297.18 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -24148,7 +26488,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Walsin"
 			(at 297.18 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -24159,7 +26499,7 @@
 				)
 			)
 		)
-		(property "Part number" ""
+		(property "Part number" "0603N102J101CT"
 			(at 297.18 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -24170,7 +26510,7 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0076"
 			(at 297.18 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -24347,6 +26687,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "GOODWORK"
+			(at 350.52 279.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ28CA"
+			(at 350.52 279.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0337"
+			(at 350.52 279.4 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24623,7 +26990,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/09fe2daf22580a99fa7fea93ccb20fb7.pdf?productCode=C90540"
 			(at 264.16 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -24656,7 +27023,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C15849"
+		(property "LCSC#" "C90540"
 			(at 264.16 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -24667,7 +27034,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FH"
 			(at 264.16 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -24678,7 +27045,7 @@
 				)
 			)
 		)
-		(property "Part number" "CL10A105KB8NNNC"
+		(property "Part number" "0603B105K500NT"
 			(at 264.16 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -24689,7 +27056,7 @@
 				)
 			)
 		)
-		(property "cost" "0.44"
+		(property "cost" "0.0108"
 			(at 264.16 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -24793,6 +27160,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 74.93 374.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "CL21A475KBQNNNE"
+			(at 74.93 374.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0321"
+			(at 74.93 374.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "66f392be-aa30-40a7-b75d-c9758c31a565")
 		)
@@ -24851,7 +27245,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C106232"
 			(at 177.8 328.93 0)
 			(hide yes)
 			(show_name no)
@@ -24884,7 +27278,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C106232"
 			(at 177.8 328.93 0)
 			(hide yes)
 			(show_name no)
@@ -24895,11 +27289,29 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0013"
 			(at 177.8 328.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 177.8 328.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "RC0402FR-07100RL"
+			(at 177.8 328.93 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24999,6 +27411,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Rubycon"
+			(at 212.09 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "63SEV100M10X10.5"
+			(at 212.09 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.2681"
+			(at 212.09 372.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2e5f9d6e-a54c-48fb-9535-d93ebf066e92")
 		)
@@ -25057,7 +27496,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/d79641c75b119a2c4dc211066947f304.pdf?productCode=C2924504"
 			(at 116.84 332.74 0)
 			(hide yes)
 			(show_name no)
@@ -25073,6 +27512,51 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1 W, 1%"
+			(at 116.84 332.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2924504"
+			(at 116.84 332.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Milliohm"
+			(at 116.84 332.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "HoJLR1206-1W-12mR-1%-75ppm"
+			(at 116.84 332.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0745"
+			(at 116.84 332.74 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25295,6 +27779,42 @@
 				)
 			)
 		)
+		(property "LCSC#" "C16015"
+			(at 297.18 151.13 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
+			(at 297.18 151.13 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SS36"
+			(at 297.18 151.13 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0383"
+			(at 297.18 151.13 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c09aa44a-055a-4f41-bd69-f841d051d754")
 		)
@@ -25388,6 +27908,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "GOODWORK"
+			(at 350.52 120.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ28CA"
+			(at 350.52 120.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0337"
+			(at 350.52 120.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d5ce62ed-41bd-4f3c-ac6a-109989d172b3")
 		)
@@ -25448,7 +27995,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/075a7e54e3698b3e27011665ed540992.pdf?productCode=C388030"
 			(at 297.18 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -25481,7 +28028,7 @@
 				)
 			)
 		)
-		(property "LCSC#" ""
+		(property "LCSC#" "C388030"
 			(at 297.18 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -25492,7 +28039,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Walsin"
 			(at 297.18 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -25503,7 +28050,7 @@
 				)
 			)
 		)
-		(property "Part number" ""
+		(property "Part number" "0603N102J101CT"
 			(at 297.18 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -25514,7 +28061,7 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0076"
 			(at 297.18 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -26128,6 +28675,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "GOODWORK"
+			(at 350.52 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SMAJ28CA"
+			(at 350.52 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0337"
+			(at 350.52 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "663ca32e-10fa-4b75-911c-d4227d604d36")
 		)
@@ -26442,7 +29016,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "MDD"
+		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
 			(at 0 0 0)
 			(hide yes)
 			(effects
